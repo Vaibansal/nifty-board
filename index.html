@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nifty Research Board</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Rule-based research on Nifty stocks from public data. Not personal investment advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="brand">Nifty Research Board</span>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <div class="seg" role="group" aria-label="Theme" id="theme"></div>
+  </header>
+  <div class="strip"><b>Not personal investment advice.</b> Not from a SEBI-registered adviser. <b>Buy</b> means better than the other stocks in this index on these rules, not that the market will rise. <b>Wait</b> means no entry at today's price.</div>
+  <div class="findbar" role="search">
+    <input type="search" id="gq" aria-label="Find a stock by name or NSE code" placeholder="Find a stock by name or NSE code, e.g. RELIANCE" autocomplete="off">
+    <div id="gres" aria-live="polite"></div>
+  </div>
+  <main id="app"><p class="empty">Loading the latest build…</p></main>
+  <p class="foot" id="foot"></p>
+</div>
+</body>
+</html>
